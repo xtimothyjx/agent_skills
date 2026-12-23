@@ -25,7 +25,7 @@ description: 把待辦事項寫進使用者 Notion 的 To Do Dump（All Tasks Ar
 | --- | --- |
 | `Task`（標題） | 短標題：對象＋要做的事，例如 `CCSTF 蘇格拉底問答 CH01–CH12`。課程名稱太長時用縮寫。不要寫成句子。 |
 | `Inbox (To Do Dump)` | 一律 `__YES__`，否則不會出現在 To Do Dump。 |
-| `Tag` | **每一項至少一個**（頁首規定要分類）。只從現有選項挑：Travel、Work、ALD、Training、Hobby、Fun、Friend & Family、Workout、Health、待辦事項、Typing、Coding、Home、Financial、我們家。課程、讀書、一般雜事用 `待辦事項`；工作相關加 `Work`；寫程式加 `Coding`。沒有合適的選項時，先問使用者要不要新增，不要自己建。 |
+| `Tag` | **每一項至少一個**（頁首規定要分類）。只從現有選項挑：Travel、Work、ALD、Training、Hobby、Fun、Friend & Family、Workout、Health、待辦事項、Typing、Coding、Home、Financial、我們家、Learning。課程、讀書、論文研讀、蘇格拉底問答用 `Learning`；一般雜事用 `待辦事項`；工作相關加 `Work`；寫程式加 `Coding`。沒有合適的選項時，先問使用者要不要新增，不要自己建。 |
 | `Done` | 新項目 `Not started`；已經開始做的 `In progress`。 |
 | `大綱` | 編號清單 `1. 2. 3.`，每行一個步驟或重點，3–5 行。最後一行可以寫完成條件。 |
 | `Date` | 只有使用者給了期限或排程時才填（用 `date:Date:start`，有時刻才設 `is_datetime` = 1）。沒有日期就留空，讓它停在 Dump 裡。不要自己編期限。 |
